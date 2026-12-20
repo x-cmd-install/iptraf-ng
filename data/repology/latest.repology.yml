@@ -1,69 +1,26 @@
-- repo: eurolinux_8
-  subrepo: baseos
+- repo: amazon_2
   srcname: iptraf-ng
   visiblename: iptraf-ng
   version: 1.1.4
-  origversion: 1.1.4-18.el8
-  status: legacy
-  summary: A console-based network monitoring utility
-  licenses:
-    - GPLv2+
-  categories:
-    - Applications/System
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: iptraf-ng
-  visiblename: iptraf-ng
-  version: 1.2.1
-  origversion: 1.2.1-2.el8
+  origversion: 1.1.4-7.amzn2
   status: outdated
   summary: A console-based network monitoring utility
   licenses:
     - GPLv2+
   categories:
     - Applications/System
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: iptraf-ng
-  binnames:
-    - iptraf-ng
-    - iptraf-ng-debuginfo
-    - iptraf-ng-debugsource
-  visiblename: iptraf-ng
-  version: 1.2.1
-  origversion: 1.2.1-4.el9
-  status: outdated
-  summary: A console-based network monitoring utility
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: iptraf-ng
-  binnames:
-    - iptraf-ng
-  visiblename: iptraf-ng
-  version: 1.2.2
-  origversion: 1:1.2.2-1
-  status: newest
-  maintainers:
-    - aron@debian.org
-  categories:
-    - net
-- repo: alpine_3_21
-  subrepo: community
-  srcname: iptraf-ng
+- repo: aosc
+  srcname: app-network/iptraf-ng
   binname: iptraf-ng
   visiblename: iptraf-ng
-  version: 1.2.1
-  origversion: 1.2.1-r1
-  status: outdated
-  summary: An IP Network Monitoring tool
+  version: 1.2.2
+  origversion: null
+  status: newest
+  summary: Console-based network monitoring utility
   maintainers:
-    - rnalrd@alpinelinux.org
-  licenses:
-    - GPL-2.0-only
+    - fallback-mnt-aosc@repology
+  categories:
+    - net
 - repo: almalinux_8
   subrepo: BaseOS
   srcname: iptraf-ng
@@ -170,6 +127,19 @@
   origversion: 1.2.1-r1
   status: outdated
   summary: An IP Network Monitoring tool (documentation)
+  maintainers:
+    - rnalrd@alpinelinux.org
+  licenses:
+    - GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: community
+  srcname: iptraf-ng
+  binname: iptraf-ng
+  visiblename: iptraf-ng
+  version: 1.2.1
+  origversion: 1.2.1-r1
+  status: outdated
+  summary: An IP Network Monitoring tool
   maintainers:
     - rnalrd@alpinelinux.org
   licenses:
@@ -382,29 +352,6 @@
     - GPLv2+
   categories:
     - Applications/System
-- repo: amazon_2
-  srcname: iptraf-ng
-  visiblename: iptraf-ng
-  version: 1.1.4
-  origversion: 1.1.4-7.amzn2
-  status: outdated
-  summary: A console-based network monitoring utility
-  licenses:
-    - GPLv2+
-  categories:
-    - Applications/System
-- repo: aosc
-  srcname: app-network/iptraf-ng
-  binname: iptraf-ng
-  visiblename: iptraf-ng
-  version: 1.2.2
-  origversion: null
-  status: newest
-  summary: Console-based network monitoring utility
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - net
 - repo: arch
   subrepo: extra
   srcname: iptraf-ng
@@ -456,19 +403,6 @@
     - GPLv2+
   categories:
     - Applications/System
-- repo: raspbian_testing
-  subrepo: main
-  srcname: iptraf-ng
-  binnames:
-    - iptraf-ng
-  visiblename: iptraf-ng
-  version: 1.2.2
-  origversion: 1:1.2.2-1
-  status: newest
-  maintainers:
-    - aron@debian.org
-  categories:
-    - net
 - repo: centos_stream_9
   subrepo: BaseOS
   srcname: iptraf-ng
@@ -661,6 +595,59 @@
     - aron@debian.org
   categories:
     - net
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: iptraf-ng
+  binnames:
+    - iptraf-ng
+  visiblename: iptraf-ng
+  version: 1.2.2
+  origversion: 1:1.2.2-1
+  status: newest
+  maintainers:
+    - aron@debian.org
+  categories:
+    - net
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: iptraf-ng
+  visiblename: iptraf-ng
+  version: 1.1.4
+  origversion: 1.1.4-18.el8
+  status: legacy
+  summary: A console-based network monitoring utility
+  licenses:
+    - GPLv2+
+  categories:
+    - Applications/System
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: iptraf-ng
+  visiblename: iptraf-ng
+  version: 1.2.1
+  origversion: 1.2.1-2.el8
+  status: outdated
+  summary: A console-based network monitoring utility
+  licenses:
+    - GPLv2+
+  categories:
+    - Applications/System
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: iptraf-ng
+  binnames:
+    - iptraf-ng
+    - iptraf-ng-debuginfo
+    - iptraf-ng-debugsource
+  visiblename: iptraf-ng
+  version: 1.2.1
+  origversion: 1.2.1-4.el9
+  status: outdated
+  summary: A console-based network monitoring utility
+  licenses:
+    - GPLv2+
+  categories:
+    - Unspecified
 - repo: exherbo
   subrepo: lmi
   srcname: net-analyzer/iptraf-ng
@@ -745,6 +732,22 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: iptraf-ng
+  binnames:
+    - iptraf-ng
+    - iptraf-ng-debuginfo
+    - iptraf-ng-debugsource
+  visiblename: iptraf-ng
+  version: 1.2.2
+  origversion: 1.2.2-2.6
+  status: newest
+  summary: TCP/IP Network Monitor
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Productivity/Networking/Diagnostic
 - repo: fedora_44
   subrepo: release
   srcname: iptraf-ng
@@ -1070,19 +1073,6 @@
     - GPLv2+
   categories:
     - Unspecified
-- repo: ubuntu_27_04
-  subrepo: tenacious/main
-  srcname: iptraf-ng
-  binnames:
-    - iptraf-ng
-  visiblename: iptraf-ng
-  version: 1.2.2
-  origversion: 1:1.2.2-1
-  status: newest
-  maintainers:
-    - aron@debian.org
-  categories:
-    - net
 - repo: openeuler_24_03_lts
   srcname: iptraf-ng
   binnames:
@@ -1230,6 +1220,18 @@
   categories:
     - Productivity/Networking/Diagnostic
 - repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: iptraf-ng
+  visiblename: iptraf-ng
+  version: 1.2.1
+  origversion: 1.2.1-bp156.3.6
+  status: legacy
+  summary: TCP/IP Network Monitor
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Productivity/Networking/Diagnostic
+- repo: opensuse_leap_15_6
   subrepo: updates/oss
   srcname: iptraf-ng
   visiblename: iptraf-ng
@@ -1247,34 +1249,6 @@
   visiblename: iptraf-ng
   version: 1.2.2
   origversion: 1.2.2-bp156.4.3.1
-  status: newest
-  summary: TCP/IP Network Monitor
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Productivity/Networking/Diagnostic
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: iptraf-ng
-  visiblename: iptraf-ng
-  version: 1.2.1
-  origversion: 1.2.1-bp156.3.6
-  status: legacy
-  summary: TCP/IP Network Monitor
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Productivity/Networking/Diagnostic
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: iptraf-ng
-  binnames:
-    - iptraf-ng
-    - iptraf-ng-debuginfo
-    - iptraf-ng-debugsource
-  visiblename: iptraf-ng
-  version: 1.2.2
-  origversion: 1.2.2-2.5
   status: newest
   summary: TCP/IP Network Monitor
   licenses:
@@ -1407,6 +1381,19 @@
   version: 1.2.1
   origversion: 1:1.2.1-2
   status: outdated
+  maintainers:
+    - aron@debian.org
+  categories:
+    - net
+- repo: raspbian_testing
+  subrepo: main
+  srcname: iptraf-ng
+  binnames:
+    - iptraf-ng
+  visiblename: iptraf-ng
+  version: 1.2.2
+  origversion: 1:1.2.2-1
+  status: newest
   maintainers:
     - aron@debian.org
   categories:
@@ -1549,9 +1536,9 @@
 - repo: spack
   srcname: iptraf-ng
   visiblename: iptraf-ng
-  version: 1.2.1
+  version: 1.2.2
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - fallback-mnt-spack@repology
   licenses:
@@ -1606,20 +1593,6 @@
   categories:
     - universe/net
 - repo: ubuntu_16_04
-  subrepo: xenial-updates/universe
-  srcname: iptraf-ng
-  binnames:
-    - iptraf-ng
-  visiblename: iptraf-ng
-  version: 1.1.4
-  origversion: 1.1.4-2ubuntu0.16.04.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - fpeters@debian.org
-  categories:
-    - universe/net
-- repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: iptraf-ng
   binnames:
@@ -1630,6 +1603,20 @@
   status: outdated
   maintainers:
     - aron@debian.org
+    - fpeters@debian.org
+  categories:
+    - universe/net
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/universe
+  srcname: iptraf-ng
+  binnames:
+    - iptraf-ng
+  visiblename: iptraf-ng
+  version: 1.1.4
+  origversion: 1.1.4-2ubuntu0.16.04.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - fpeters@debian.org
   categories:
     - universe/net
@@ -1730,6 +1717,19 @@
     - net
 - repo: ubuntu_26_10
   subrepo: stonking/main
+  srcname: iptraf-ng
+  binnames:
+    - iptraf-ng
+  visiblename: iptraf-ng
+  version: 1.2.2
+  origversion: 1:1.2.2-1
+  status: newest
+  maintainers:
+    - aron@debian.org
+  categories:
+    - net
+- repo: ubuntu_27_04
+  subrepo: tenacious/main
   srcname: iptraf-ng
   binnames:
     - iptraf-ng
